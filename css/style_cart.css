@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #e8f5e9;
+}
+
+.card-img-left {
+  margin-left: 12px;
+  border-radius: 12px;
+}
+
+.card {
+  max-width: 100%;
+  flex-direction: row;
+  align-items: center;
+  width: 500px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  border: 2px solid #f9a825;
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cart-item_dd {
+  border-radius: 8px;
+  background-color: #e3f1e5;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.favorite-title {
+  position: relative;
+  padding-bottom: 10px;
+}
+.favorite-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 20%;
+  height: 2px;
+  background-color: #1b8a3a;
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+}
+.favorite-title:hover::after {
+  width: 50%;
+}
+
+.favorite-items-container {
+  display: flex;
+  overflow-x: auto;
+  padding: 12px;
+  gap: 10px;
+}
+.favorite-items-container .card_fav {
+  flex-shrink: 0;
+  width: 300px;
+  flex-direction: column;
+}
+.favorite-items-container .card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.favorite-items-container .card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.favorite-items-container .fa-heart {
+  cursor: pointer;
+}
+.favorite-items-container .fa-heart.active {
+  color: red;
+}
+
+/* ---------- Mobile only: keep the cart cards inside the screen ---------- */
+@media (max-width: 767.98px) {
+  #cart-items {
+    display: block;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  #cart-items > .row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  #cart-items .card {
+    width: 100%;
+  }
+  #cart-items .card-body {
+    min-width: 0;
+    padding: 12px;
+  }
+  #cart-items .card-body .d-flex {
+    flex-wrap: wrap;
+  }
+  #cart-items .card-body .btn-danger {
+    margin-left: 0 !important;
+    margin-top: 10px;
+  }
+}

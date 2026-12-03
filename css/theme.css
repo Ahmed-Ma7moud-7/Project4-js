@@ -1,0 +1,27 @@
+/* Football theme: pitch green, dark green navbar, gold accents */
+.navbar.bg-light { background-color: #0b3d1e !important; }
+.navbar .navbar-brand, .navbar .navbar-brand:hover, #usernameDisplay, .navbar .nav-link { color: #fff; }
+.navbar .nav-link:hover { color: #f9a825; }
+
+.btn-primary { background-color: #1b8a3a; border-color: #1b8a3a; }
+.btn-primary:hover, .btn-primary:focus { background-color: #146b2c; border-color: #146b2c; }
+.btn-outline-primary { color: #fff; border-color: #fff; }
+.btn-outline-primary:hover { color: #0b3d1e; background-color: #fff; border-color: #fff; }
+.btn-outline-success { color: #f9a825; border-color: #f9a825; }
+.btn-outline-success:hover { color: #0b3d1e; background-color: #f9a825; border-color: #f9a825; }
+.navbar .btn-outline-danger { color: #fff; border-color: #fff; }
+.navbar .btn-outline-danger:hover { color: #0b3d1e; background-color: #fff; border-color: #fff; }
+.btn-block.bg-dark { background-color: #0b3d1e !important; }
+.btn-block.bg-dark:hover { background-color: #146b2c !important; }
+.form-control:focus { border-color: #1b8a3a; box-shadow: 0 0 0 0.2rem rgba(27, 138, 58, 0.25); }
+a { color: #1b8a3a; }
+a:hover { color: #146b2c; }
+.card-title { color: #0b3d1e; }
+
+/* Mobile: a full cart makes the dropdown taller than the screen */
+@media (max-width: 767.98px) {
+  .cart-dropdown {
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+}
